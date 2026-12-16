@@ -1,0 +1,912 @@
+{
+ "v0.1 titles (NBA/BAA, played in that title run)": [
+  [
+   "Bill Russell",
+   11.0
+  ],
+  [
+   "Sam Jones",
+   10.0
+  ],
+  [
+   "Tom Heinsohn",
+   8.0
+  ],
+  [
+   "Tom Sanders",
+   8.0
+  ],
+  [
+   "John Havlicek",
+   8.0
+  ],
+  [
+   "K.C. Jones",
+   8.0
+  ],
+  [
+   "Robert Horry",
+   7.0
+  ],
+  [
+   "Frank Ramsey",
+   7.0
+  ],
+  [
+   "Scottie Pippen",
+   6.0
+  ],
+  [
+   "Jim Loscutoff",
+   6.0
+  ],
+  [
+   "Kareem Abdul-Jabbar",
+   6.0
+  ],
+  [
+   "Michael Jordan",
+   6.0
+  ],
+  [
+   "Bob Cousy",
+   6.0
+  ],
+  [
+   "Don Nelson",
+   5.0
+  ],
+  [
+   "Jim Pollard",
+   5.0
+  ]
+ ],
+ "v0.2 career points (NBA/BAA regular season)": [
+  [
+   "LeBron James",
+   43440.0
+  ],
+  [
+   "Kareem Abdul-Jabbar",
+   38387.0
+  ],
+  [
+   "Karl Malone",
+   36928.0
+  ],
+  [
+   "Kobe Bryant",
+   33643.0
+  ],
+  [
+   "Kevin Durant",
+   32597.0
+  ],
+  [
+   "Michael Jordan",
+   32292.0
+  ],
+  [
+   "Dirk Nowitzki",
+   31560.0
+  ],
+  [
+   "Wilt Chamberlain",
+   31419.0
+  ],
+  [
+   "James Harden",
+   29339.0
+  ],
+  [
+   "Shaquille O'Neal",
+   28596.0
+  ],
+  [
+   "Carmelo Anthony",
+   28289.0
+  ],
+  [
+   "Moses Malone",
+   27409.0
+  ]
+ ],
+ "v0.3 points per game (min 400 games)": [
+  [
+   "Michael Jordan",
+   30.12
+  ],
+  [
+   "Wilt Chamberlain",
+   30.07
+  ],
+  [
+   "Luka Dončić",
+   29.22
+  ],
+  [
+   "Joel Embiid",
+   27.64
+  ],
+  [
+   "Elgin Baylor",
+   27.36
+  ],
+  [
+   "Kevin Durant",
+   27.14
+  ],
+  [
+   "Jerry West",
+   27.03
+  ],
+  [
+   "LeBron James",
+   26.78
+  ],
+  [
+   "Allen Iverson",
+   26.66
+  ],
+  [
+   "Bob Pettit",
+   26.36
+  ],
+  [
+   "George Gervin",
+   26.18
+  ],
+  [
+   "Oscar Robertson",
+   25.68
+  ]
+ ],
+ "v0.4 MVP awards (NBA)": [
+  [
+   "Kareem Abdul-Jabbar",
+   6.0
+  ],
+  [
+   "Bill Russell",
+   5.0
+  ],
+  [
+   "Michael Jordan",
+   5.0
+  ],
+  [
+   "Wilt Chamberlain",
+   4.0
+  ],
+  [
+   "LeBron James",
+   4.0
+  ],
+  [
+   "Magic Johnson",
+   3.0
+  ],
+  [
+   "Nikola Jokić",
+   3.0
+  ],
+  [
+   "Moses Malone",
+   3.0
+  ],
+  [
+   "Larry Bird",
+   3.0
+  ],
+  [
+   "Karl Malone",
+   2.0
+  ],
+  [
+   "Steve Nash",
+   2.0
+  ],
+  [
+   "Giannis Antetokounmpo",
+   2.0
+  ]
+ ],
+ "v0.5 career Win Shares (NBA/BAA)": [
+  [
+   "LeBron James",
+   276.9
+  ],
+  [
+   "Kareem Abdul-Jabbar",
+   273.3
+  ],
+  [
+   "Wilt Chamberlain",
+   247.2
+  ],
+  [
+   "Karl Malone",
+   234.6
+  ],
+  [
+   "Chris Paul",
+   215.3
+  ],
+  [
+   "Michael Jordan",
+   213.9
+  ],
+  [
+   "John Stockton",
+   207.6
+  ],
+  [
+   "Dirk Nowitzki",
+   206.4
+  ],
+  [
+   "Tim Duncan",
+   206.3
+  ],
+  [
+   "Kevin Garnett",
+   191.5
+  ],
+  [
+   "Oscar Robertson",
+   189.1
+  ],
+  [
+   "Kevin Durant",
+   186.2
+  ]
+ ],
+ "v0.5b career Win Shares (NBA/BAA + ABA)": [
+  [
+   "LeBron James",
+   276.9
+  ],
+  [
+   "Kareem Abdul-Jabbar",
+   273.3
+  ],
+  [
+   "Wilt Chamberlain",
+   247.2
+  ],
+  [
+   "Karl Malone",
+   234.6
+  ],
+  [
+   "Chris Paul",
+   215.3
+  ],
+  [
+   "Michael Jordan",
+   213.9
+  ],
+  [
+   "John Stockton",
+   207.6
+  ],
+  [
+   "Dirk Nowitzki",
+   206.4
+  ],
+  [
+   "Tim Duncan",
+   206.3
+  ],
+  [
+   "Kevin Garnett",
+   191.5
+  ],
+  [
+   "Artis Gilmore",
+   189.8
+  ],
+  [
+   "Oscar Robertson",
+   189.1
+  ]
+ ],
+ "v0.6 WS per 48, no minimum (name, WS/48)": [
+  [
+   "Chad Gallagher",
+   1.6
+  ],
+  [
+   "Tyson Wheeler",
+   1.6
+  ],
+  [
+   "Markquis Nowell",
+   1.2
+  ],
+  [
+   "Cedric Lewis",
+   1.2
+  ],
+  [
+   "Frank Reddout",
+   0.8
+  ],
+  [
+   "Trevon Duval",
+   0.8
+  ],
+  [
+   "Cozell McQueen",
+   0.686
+  ],
+  [
+   "Bob Miller",
+   0.6
+  ]
+ ],
+ "v0.6 WS per 48, no minimum (career minutes of those leaders)": [
+  [
+   "Chad Gallagher",
+   3,
+   2
+  ],
+  [
+   "Tyson Wheeler",
+   3,
+   1
+  ],
+  [
+   "Markquis Nowell",
+   4,
+   1
+  ],
+  [
+   "Cedric Lewis",
+   4,
+   3
+  ],
+  [
+   "Frank Reddout",
+   18,
+   7
+  ],
+  [
+   "Trevon Duval",
+   6,
+   3
+  ],
+  [
+   "Cozell McQueen",
+   7,
+   3
+  ],
+  [
+   "Bob Miller",
+   8,
+   2
+  ]
+ ],
+ "v0.6 PER, no minimum (name, minutes-weighted PER)": [
+  [
+   "Steven Hill",
+   88.3
+  ],
+  [
+   "Ian Lockhart",
+   76.3
+  ],
+  [
+   "Ahmad Caver",
+   76.2
+  ],
+  [
+   "Tyson Wheeler",
+   76.1
+  ],
+  [
+   "Dave Scholz",
+   67.6
+  ],
+  [
+   "Chad Gallagher",
+   66.8
+  ],
+  [
+   "Cedric Lewis",
+   62.7
+  ],
+  [
+   "Cozell McQueen",
+   58.3
+  ]
+ ],
+ "v0.6 PER, no minimum (career minutes, games)": [
+  [
+   "Steven Hill",
+   2,
+   1
+  ],
+  [
+   "Ian Lockhart",
+   2,
+   1
+  ],
+  [
+   "Ahmad Caver",
+   1,
+   1
+  ],
+  [
+   "Tyson Wheeler",
+   3,
+   1
+  ],
+  [
+   "Dave Scholz",
+   1,
+   1
+  ],
+  [
+   "Chad Gallagher",
+   3,
+   2
+  ],
+  [
+   "Cedric Lewis",
+   4,
+   3
+  ],
+  [
+   "Cozell McQueen",
+   7,
+   3
+  ]
+ ],
+ "v0.6 WS per 48, min 15,000 minutes": [
+  [
+   "Nikola Jokić",
+   0.2643
+  ],
+  [
+   "David Robinson",
+   0.2504
+  ],
+  [
+   "Michael Jordan",
+   0.2504
+  ],
+  [
+   "Wilt Chamberlain",
+   0.2479
+  ],
+  [
+   "Neil Johnston",
+   0.2413
+  ],
+  [
+   "Kareem Abdul-Jabbar",
+   0.2284
+  ],
+  [
+   "Chris Paul",
+   0.2255
+  ],
+  [
+   "Magic Johnson",
+   0.2248
+  ],
+  [
+   "LeBron James",
+   0.2178
+  ],
+  [
+   "Charles Barkley",
+   0.2161
+  ],
+  [
+   "Rudy Gobert",
+   0.2154
+  ],
+  [
+   "Jerry West",
+   0.2134
+  ]
+ ],
+ "v0.6 PER (minutes-weighted), min 15,000 minutes": [
+  [
+   "Nikola Jokić",
+   28.83
+  ],
+  [
+   "Joel Embiid",
+   27.99
+  ],
+  [
+   "Michael Jordan",
+   27.9
+  ],
+  [
+   "LeBron James",
+   26.68
+  ],
+  [
+   "Anthony Davis",
+   26.68
+  ],
+  [
+   "Shaquille O'Neal",
+   26.43
+  ],
+  [
+   "David Robinson",
+   26.17
+  ],
+  [
+   "Wilt Chamberlain",
+   26.16
+  ],
+  [
+   "Giannis Antetokounmpo",
+   26.08
+  ],
+  [
+   "Luka Dončić",
+   25.87
+  ],
+  [
+   "Bob Pettit",
+   25.45
+  ],
+  [
+   "Neil Johnston",
+   24.87
+  ]
+ ],
+ "v0.7 career VORP (exists from 1973-74)": [
+  [
+   "LeBron James",
+   159.5
+  ],
+  [
+   "Michael Jordan",
+   116.1
+  ],
+  [
+   "John Stockton",
+   106.4
+  ],
+  [
+   "Karl Malone",
+   99.1
+  ],
+  [
+   "Chris Paul",
+   98.7
+  ],
+  [
+   "Kevin Garnett",
+   97.0
+  ],
+  [
+   "Kevin Durant",
+   92.5
+  ],
+  [
+   "Tim Duncan",
+   91.2
+  ],
+  [
+   "James Harden",
+   87.9
+  ],
+  [
+   "Kareem Abdul-Jabbar",
+   85.9
+  ],
+  [
+   "Dirk Nowitzki",
+   85.0
+  ],
+  [
+   "Nikola Jokić",
+   82.4
+  ]
+ ],
+ "v0.7 VORP for pre-1974 legends": [
+  [
+   "Bill Russell",
+   null
+  ],
+  [
+   "Wilt Chamberlain",
+   null
+  ],
+  [
+   "George Mikan",
+   null
+  ],
+  [
+   "Oscar Robertson",
+   1.2
+  ],
+  [
+   "Jerry West",
+   1.6
+  ]
+ ],
+ "v0.8 five criteria, equal weights, middle settings (ABA counted)": [
+  [
+   "LeBron James",
+   0.931,
+   0.94,
+   1.0,
+   1.0,
+   0.72,
+   1.0
+  ],
+  [
+   "Michael Jordan",
+   0.835,
+   1.0,
+   0.72,
+   0.87,
+   0.75,
+   0.83
+  ],
+  [
+   "Kareem Abdul-Jabbar",
+   0.713,
+   0.92,
+   0.83,
+   0.6,
+   0.53,
+   0.68
+  ],
+  [
+   "Tim Duncan",
+   0.661,
+   0.74,
+   0.71,
+   0.67,
+   0.57,
+   0.62
+  ],
+  [
+   "Shaquille O'Neal",
+   0.644,
+   0.84,
+   0.67,
+   0.66,
+   0.5,
+   0.55
+  ],
+  [
+   "Kobe Bryant",
+   0.61,
+   0.73,
+   0.62,
+   0.49,
+   0.55,
+   0.66
+  ],
+  [
+   "Magic Johnson",
+   0.608,
+   0.71,
+   0.48,
+   0.59,
+   0.64,
+   0.61
+  ],
+  [
+   "Wilt Chamberlain",
+   0.59,
+   0.95,
+   0.68,
+   0.54,
+   0.36,
+   0.42
+  ],
+  [
+   "Karl Malone",
+   0.539,
+   0.8,
+   0.79,
+   0.39,
+   0.06,
+   0.66
+  ],
+  [
+   "Larry Bird",
+   0.537,
+   0.72,
+   0.46,
+   0.44,
+   0.42,
+   0.64
+  ],
+  [
+   "Kevin Durant",
+   0.537,
+   0.83,
+   0.65,
+   0.55,
+   0.24,
+   0.41
+  ],
+  [
+   "Nikola Jokić",
+   0.526,
+   0.84,
+   0.5,
+   0.63,
+   0.14,
+   0.52
+  ],
+  [
+   "George Mikan",
+   0.524,
+   0.88,
+   0.34,
+   0.58,
+   0.62,
+   0.19
+  ],
+  [
+   "Bill Russell",
+   0.523,
+   0.53,
+   0.38,
+   0.39,
+   1.0,
+   0.31
+  ],
+  [
+   "Julius Erving",
+   0.517,
+   0.67,
+   0.54,
+   0.47,
+   0.42,
+   0.49
+  ]
+ ],
+ "v0.8 five criteria, equal weights, middle settings (ABA not counted)": [
+  [
+   "LeBron James",
+   0.931,
+   0.94,
+   1.0,
+   1.0,
+   0.72,
+   1.0
+  ],
+  [
+   "Michael Jordan",
+   0.835,
+   1.0,
+   0.72,
+   0.87,
+   0.75,
+   0.83
+  ],
+  [
+   "Kareem Abdul-Jabbar",
+   0.713,
+   0.92,
+   0.83,
+   0.6,
+   0.53,
+   0.68
+  ],
+  [
+   "Tim Duncan",
+   0.661,
+   0.74,
+   0.71,
+   0.67,
+   0.57,
+   0.62
+  ],
+  [
+   "Shaquille O'Neal",
+   0.644,
+   0.84,
+   0.67,
+   0.66,
+   0.5,
+   0.55
+  ],
+  [
+   "Kobe Bryant",
+   0.61,
+   0.73,
+   0.62,
+   0.49,
+   0.55,
+   0.66
+  ],
+  [
+   "Magic Johnson",
+   0.608,
+   0.71,
+   0.48,
+   0.59,
+   0.64,
+   0.61
+  ],
+  [
+   "Wilt Chamberlain",
+   0.59,
+   0.95,
+   0.68,
+   0.54,
+   0.36,
+   0.42
+  ],
+  [
+   "Karl Malone",
+   0.539,
+   0.8,
+   0.79,
+   0.39,
+   0.06,
+   0.66
+  ],
+  [
+   "Larry Bird",
+   0.537,
+   0.72,
+   0.46,
+   0.44,
+   0.42,
+   0.64
+  ],
+  [
+   "Kevin Durant",
+   0.537,
+   0.83,
+   0.65,
+   0.55,
+   0.24,
+   0.41
+  ],
+  [
+   "Nikola Jokić",
+   0.526,
+   0.84,
+   0.5,
+   0.63,
+   0.14,
+   0.52
+  ],
+  [
+   "George Mikan",
+   0.524,
+   0.88,
+   0.34,
+   0.58,
+   0.62,
+   0.19
+  ],
+  [
+   "Bill Russell",
+   0.523,
+   0.53,
+   0.38,
+   0.39,
+   1.0,
+   0.31
+  ],
+  [
+   "Hakeem Olajuwon",
+   0.487,
+   0.68,
+   0.58,
+   0.56,
+   0.25,
+   0.37
+  ]
+ ]
+}

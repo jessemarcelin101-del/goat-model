@@ -1,0 +1,106 @@
+player,player_id,first_pct,top3_pct,top5_pct,top10_pct,avg_rank,best_rank,worst_rank,run
+LeBron James,jamesle01,95.38,100.0,100.0,100.0,1.05,1,3,main (seed 23)
+Michael Jordan,jordami01,4.52,99.93,100.0,100.0,1.97,1,4,main (seed 23)
+Kareem Abdul-Jabbar,abdulka01,0.0,77.24,98.21,100.0,3.31,2,10,main (seed 23)
+Tim Duncan,duncati01,0.0,8.4,80.4,100.0,4.66,3,9,main (seed 23)
+Shaquille O'Neal,onealsh01,0.0,6.72,51.24,99.93,5.68,3,12,main (seed 23)
+Magic Johnson,johnsma02,0.0,0.22,12.38,93.46,7.55,3,19,main (seed 23)
+Kobe Bryant,bryanko01,0.0,0.31,9.81,93.64,7.58,3,25,main (seed 23)
+Wilt Chamberlain,chambwi01,0.0,1.35,24.17,76.44,8.34,2,26,main (seed 23)
+Kevin Durant,duranke01,0.0,0.0,0.01,37.68,11.3,5,21,main (seed 23)
+Karl Malone,malonka01,0.0,0.0,2.43,45.69,12.0,4,39,main (seed 23)
+Larry Bird,birdla01,0.0,0.0,0.0,31.61,12.31,6,27,main (seed 23)
+Nikola Jokić,jokicni01,0.0,0.36,2.42,30.39,12.85,3,31,main (seed 23)
+George Mikan,mikange01,0.0,0.9,5.8,34.79,14.72,2,46,main (seed 23)
+Bill Russell,russebi01,0.1,4.57,13.13,40.25,15.91,1,81,main (seed 23)
+Hakeem Olajuwon,olajuha01,0.0,0.0,0.0,2.14,16.38,7,29,main (seed 23)
+LeBron James,jamesle01,95.37,99.99,100.0,100.0,1.05,1,4,seed 6
+Michael Jordan,jordami01,4.57,99.92,100.0,100.0,1.97,1,4,seed 6
+Kareem Abdul-Jabbar,abdulka01,0.0,76.85,98.39,100.0,3.32,2,10,seed 6
+Tim Duncan,duncati01,0.0,9.36,80.69,100.0,4.63,3,10,seed 6
+Shaquille O'Neal,onealsh01,0.0,6.32,51.27,99.95,5.68,3,12,seed 6
+Magic Johnson,johnsma02,0.0,0.22,12.81,93.78,7.49,3,21,seed 6
+Kobe Bryant,bryanko01,0.0,0.18,9.63,93.38,7.53,3,24,seed 6
+Wilt Chamberlain,chambwi01,0.0,0.96,23.17,76.18,8.42,2,25,seed 6
+Kevin Durant,duranke01,0.0,0.0,0.0,36.7,11.37,6,20,seed 6
+Karl Malone,malonka01,0.0,0.0,2.44,44.98,12.09,4,45,seed 6
+Larry Bird,birdla01,0.0,0.0,0.0,32.22,12.24,6,28,seed 6
+Nikola Jokić,jokicni01,0.0,0.36,2.47,30.51,12.8,3,31,seed 6
+George Mikan,mikange01,0.0,0.98,5.5,35.51,14.62,3,47,seed 6
+Bill Russell,russebi01,0.06,4.86,13.62,40.25,15.74,1,85,seed 6
+Hakeem Olajuwon,olajuha01,0.0,0.0,0.0,1.96,16.38,7,30,seed 6
+LeBron James,jamesle01,89.54,99.77,100.0,100.0,1.13,1,5,R1 weights 0-100%
+Michael Jordan,jordami01,8.33,99.18,100.0,100.0,1.99,1,5,R1 weights 0-100%
+Kareem Abdul-Jabbar,abdulka01,0.02,65.5,93.32,99.83,3.58,1,17,R1 weights 0-100%
+Tim Duncan,duncati01,0.0,8.92,69.92,99.55,4.99,3,15,R1 weights 0-100%
+Shaquille O'Neal,onealsh01,0.0,6.39,42.5,99.76,6.01,3,14,R1 weights 0-100%
+Kobe Bryant,bryanko01,0.0,1.24,11.31,86.73,8.1,2,30,R1 weights 0-100%
+Magic Johnson,johnsma02,0.0,0.76,15.89,83.31,8.26,3,27,R1 weights 0-100%
+Wilt Chamberlain,chambwi01,0.24,3.38,23.44,70.15,8.8,1,27,R1 weights 0-100%
+Kevin Durant,duranke01,0.0,0.0,0.11,38.15,11.54,4,24,R1 weights 0-100%
+Karl Malone,malonka01,0.0,0.35,9.6,46.4,13.23,2,98,R1 weights 0-100%
+Larry Bird,birdla01,0.0,0.0,0.62,31.77,13.25,4,33,R1 weights 0-100%
+Nikola Jokić,jokicni01,0.0,1.25,4.73,31.82,13.64,3,60,R1 weights 0-100%
+George Mikan,mikange01,0.11,2.46,9.69,37.86,15.83,1,70,R1 weights 0-100%
+Hakeem Olajuwon,olajuha01,0.0,0.0,0.0,3.55,16.66,6,35,R1 weights 0-100%
+David Robinson,robinda01,0.0,0.0,0.07,5.53,17.23,4,52,R1 weights 0-100%
+LeBron James,jamesle01,83.68,100.0,100.0,100.0,1.16,1,3,R2 rank scoring
+Michael Jordan,jordami01,16.31,99.99,100.0,100.0,1.86,1,4,R2 rank scoring
+Kareem Abdul-Jabbar,abdulka01,0.01,84.29,99.7,100.0,3.18,1,8,R2 rank scoring
+Tim Duncan,duncati01,0.0,5.29,80.99,100.0,4.7,3,10,R2 rank scoring
+Shaquille O'Neal,onealsh01,0.0,10.26,80.42,100.0,4.72,3,9,R2 rank scoring
+Wilt Chamberlain,chambwi01,0.0,0.03,27.37,95.08,6.9,3,22,R2 rank scoring
+Kobe Bryant,bryanko01,0.0,0.07,5.41,94.01,7.36,3,22,R2 rank scoring
+Magic Johnson,johnsma02,0.0,0.02,4.81,91.08,8.0,3,21,R2 rank scoring
+Kevin Durant,duranke01,0.0,0.0,0.29,78.5,9.1,5,16,R2 rank scoring
+Larry Bird,birdla01,0.0,0.0,0.0,37.33,11.79,7,29,R2 rank scoring
+Hakeem Olajuwon,olajuha01,0.0,0.0,0.0,16.01,12.86,6,28,R2 rank scoring
+Stephen Curry,curryst01,0.0,0.0,0.0,6.92,13.93,8,29,R2 rank scoring
+David Robinson,robinda01,0.0,0.0,0.0,8.22,14.88,7,31,R2 rank scoring
+Nikola Jokić,jokicni01,0.0,0.01,0.2,15.82,15.15,3,48,R2 rank scoring
+Dirk Nowitzki,nowitdi01,0.0,0.0,0.0,1.8,17.06,7,40,R2 rank scoring
+LeBron James,jamesle01,96.21,100.0,100.0,100.0,1.04,1,3,R4 harsher era dial (0-2)
+Michael Jordan,jordami01,3.73,99.97,100.0,100.0,1.97,1,4,R4 harsher era dial (0-2)
+Tim Duncan,duncati01,0.0,37.15,89.86,100.0,4.03,3,9,R4 harsher era dial (0-2)
+Kareem Abdul-Jabbar,abdulka01,0.0,44.59,77.72,99.9,4.24,2,18,R4 harsher era dial (0-2)
+Shaquille O'Neal,onealsh01,0.0,13.18,67.06,99.97,5.1,3,11,R4 harsher era dial (0-2)
+Kobe Bryant,bryanko01,0.0,0.7,25.89,96.2,6.7,3,24,R4 harsher era dial (0-2)
+Magic Johnson,johnsma02,0.0,0.26,10.64,92.59,7.6,3,21,R4 harsher era dial (0-2)
+Kevin Durant,duranke01,0.0,0.0,0.11,62.86,10.09,5,19,R4 harsher era dial (0-2)
+Karl Malone,malonka01,0.0,0.0,2.29,51.58,11.57,4,39,R4 harsher era dial (0-2)
+Nikola Jokić,jokicni01,0.0,0.6,4.62,44.24,11.6,3,31,R4 harsher era dial (0-2)
+Larry Bird,birdla01,0.0,0.0,0.0,36.07,12.33,7,28,R4 harsher era dial (0-2)
+Wilt Chamberlain,chambwi01,0.0,0.73,12.13,38.01,14.99,2,44,R4 harsher era dial (0-2)
+Hakeem Olajuwon,olajuha01,0.0,0.0,0.0,2.97,15.57,7,28,R4 harsher era dial (0-2)
+David Robinson,robinda01,0.0,0.0,0.0,4.66,15.62,7,30,R4 harsher era dial (0-2)
+Stephen Curry,curryst01,0.0,0.0,0.0,10.92,15.89,8,32,R4 harsher era dial (0-2)
+LeBron James,jamesle01,58.94,98.62,99.89,100.0,1.47,1,6,R5 finals losses count against
+Michael Jordan,jordami01,40.81,100.0,100.0,100.0,1.6,1,3,R5 finals losses count against
+Kareem Abdul-Jabbar,abdulka01,0.0,55.17,91.93,100.0,3.77,2,10,R5 finals losses count against
+Tim Duncan,duncati01,0.0,27.22,89.45,100.0,4.15,2,9,R5 finals losses count against
+Shaquille O'Neal,onealsh01,0.0,5.67,50.52,99.97,5.69,3,11,R5 finals losses count against
+Kobe Bryant,bryanko01,0.0,0.11,13.22,93.12,7.41,3,25,R5 finals losses count against
+Magic Johnson,johnsma02,0.0,0.0,2.16,86.31,8.69,4,21,R5 finals losses count against
+Wilt Chamberlain,chambwi01,0.0,0.83,15.39,56.71,10.32,2,31,R5 finals losses count against
+Nikola Jokić,jokicni01,0.0,0.67,3.65,41.98,11.5,3,27,R5 finals losses count against
+Kevin Durant,duranke01,0.0,0.0,0.0,34.17,11.53,6,22,R5 finals losses count against
+Karl Malone,malonka01,0.0,0.0,3.08,48.28,11.8,4,39,R5 finals losses count against
+Larry Bird,birdla01,0.0,0.0,0.0,31.66,12.66,7,28,R5 finals losses count against
+George Mikan,mikange01,0.01,2.79,10.86,45.47,13.27,1,44,R5 finals losses count against
+Bill Russell,russebi01,0.24,8.92,19.85,45.48,14.82,1,81,R5 finals losses count against
+David Robinson,robinda01,0.0,0.0,0.0,5.31,15.28,7,30,R5 finals losses count against
+LeBron James,jamesle01,92.67,100.0,100.0,100.0,1.07,1,2,R3 modern only (1973-74 on) + VORP judge
+Michael Jordan,jordami01,7.33,100.0,100.0,100.0,1.93,1,2,R3 modern only (1973-74 on) + VORP judge
+Tim Duncan,duncati01,0.0,60.81,98.61,100.0,3.49,3,8,R3 modern only (1973-74 on) + VORP judge
+Magic Johnson,johnsma02,0.0,23.61,71.84,99.48,4.72,3,18,R3 modern only (1973-74 on) + VORP judge
+Shaquille O'Neal,onealsh01,0.0,9.33,59.12,99.83,5.13,3,16,R3 modern only (1973-74 on) + VORP judge
+Kobe Bryant,bryanko01,0.0,1.18,49.37,98.69,5.75,3,19,R3 modern only (1973-74 on) + VORP judge
+Larry Bird,birdla01,0.0,0.0,1.88,85.6,8.65,4,22,R3 modern only (1973-74 on) + VORP judge
+Kareem Abdul-Jabbar,abdulka01,0.0,0.0,0.14,86.92,8.65,5,22,R3 modern only (1973-74 on) + VORP judge
+Kevin Durant,duranke01,0.0,0.0,0.63,74.18,9.5,4,13,R3 modern only (1973-74 on) + VORP judge
+Nikola Jokić,jokicni01,0.0,4.91,13.03,58.76,9.5,3,22,R3 modern only (1973-74 on) + VORP judge
+Karl Malone,malonka01,0.0,0.16,5.32,46.7,11.42,3,31,R3 modern only (1973-74 on) + VORP judge
+Stephen Curry,curryst01,0.0,0.0,0.0,19.42,13.39,7,22,R3 modern only (1973-74 on) + VORP judge
+David Robinson,robinda01,0.0,0.0,0.0,4.59,14.26,6,22,R3 modern only (1973-74 on) + VORP judge
+Hakeem Olajuwon,olajuha01,0.0,0.0,0.0,2.76,14.26,7,22,R3 modern only (1973-74 on) + VORP judge
+Dirk Nowitzki,nowitdi01,0.0,0.0,0.0,1.03,16.53,7,23,R3 modern only (1973-74 on) + VORP judge

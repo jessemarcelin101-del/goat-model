@@ -1,0 +1,4 @@
+5 known values: PASS {'jordan_titles': 6, 'russell_titles': 11, 'horry_titles': 7, 'jordan_career_ws': np.float64(213.9)}
+3 dominance (first 25 runs, top 40): PASS
+2 Robert Horry never top 50: FAIL (best rank 21, average 156)
+4 second seed: PASS (largest first-place gap 0.05 points)
